@@ -1,0 +1,34 @@
+{
+  "source_url": "https://github.com/mem0ai/mem0",
+  "final_url": "https://github.com/mem0ai/mem0",
+  "title": "GitHub - mem0ai/mem0: Universal memory layer for AI Agents · GitHub",
+  "saved_at": "2026-04-18T14:17:30+00:00",
+  "status_code": 200,
+  "content_type": "text/html; charset=utf-8",
+  "content_length_bytes": 384366,
+  "text_length_chars": 10303,
+  "counts": {
+    "unique_links": 185,
+    "unique_images": 9,
+    "downloaded_images": 8,
+    "failed_images": 1,
+    "scripts": 91,
+    "stylesheets": 17,
+    "icons": 2
+  },
+  "files": {
+    "html": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/page.html",
+    "text": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/page.txt",
+    "metadata": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/metadata.json",
+    "links": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/links.json",
+    "images": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/images.json",
+    "resources": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/resources.json",
+    "archive": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/archive.json",
+    "summary": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/summary.md",
+    "assets_dir": "artifacts/web-archive/github.com/20260418-141717-mem0ai-mem0/assets/images"
+  },
+  "notes": [
+    "This archive stores the fetched HTML response, not a browser-rendered DOM snapshot.",
+    "Relative URLs were resolved against the page base URL before writing JSON manifests."
+  ]
+}

@@ -1,0 +1,1994 @@
+[
+  {
+    "url": "https://github.com/mem0ai/mem0#start-of-content",
+    "occurrences": 1,
+    "texts": [
+      "Skip to content"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/",
+    "occurrences": 2,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fmem0ai%2Fmem0",
+    "occurrences": 2,
+    "texts": [
+      "Sign in"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/copilot",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Copilot Write better code with AI"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/spark",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Spark Build and deploy intelligent apps"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/models",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Models Manage and compare prompts"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mcp",
+    "occurrences": 1,
+    "texts": [
+      "MCP Registry New Integrate external tools"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/actions",
+    "occurrences": 1,
+    "texts": [
+      "Actions Automate any workflow"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/codespaces",
+    "occurrences": 1,
+    "texts": [
+      "Codespaces Instant dev environments"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/issues",
+    "occurrences": 1,
+    "texts": [
+      "Issues Plan and track work"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/code-review",
+    "occurrences": 1,
+    "texts": [
+      "Code Review Manage code changes"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/security/advanced-security",
+    "occurrences": 2,
+    "texts": [
+      "GitHub Advanced Security Find and fix vulnerabilities",
+      "GitHub Advanced Security Enterprise-grade security features"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/security/advanced-security/code-security",
+    "occurrences": 1,
+    "texts": [
+      "Code security Secure your code as you build"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/security/advanced-security/secret-protection",
+    "occurrences": 1,
+    "texts": [
+      "Secret protection Stop leaks before they start"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/why-github",
+    "occurrences": 1,
+    "texts": [
+      "Why GitHub"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.github.com/",
+    "occurrences": 3,
+    "texts": [
+      "Documentation",
+      "Docs"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.blog/",
+    "occurrences": 1,
+    "texts": [
+      "Blog"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.blog/changelog",
+    "occurrences": 1,
+    "texts": [
+      "Changelog"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/marketplace",
+    "occurrences": 1,
+    "texts": [
+      "Marketplace"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features",
+    "occurrences": 1,
+    "texts": [
+      "View all features"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/enterprise",
+    "occurrences": 2,
+    "texts": [
+      "Enterprises",
+      "Enterprise platform AI-powered developer platform"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/team",
+    "occurrences": 1,
+    "texts": [
+      "Small and medium teams"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/enterprise/startups",
+    "occurrences": 1,
+    "texts": [
+      "Startups"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry/nonprofits",
+    "occurrences": 1,
+    "texts": [
+      "Nonprofits"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/use-case/app-modernization",
+    "occurrences": 1,
+    "texts": [
+      "App Modernization"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devsecops",
+    "occurrences": 1,
+    "texts": [
+      "DevSecOps"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/use-case/devops",
+    "occurrences": 1,
+    "texts": [
+      "DevOps"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/use-case/ci-cd",
+    "occurrences": 1,
+    "texts": [
+      "CI/CD"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/use-case",
+    "occurrences": 1,
+    "texts": [
+      "View all use cases"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry/healthcare",
+    "occurrences": 1,
+    "texts": [
+      "Healthcare"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry/financial-services",
+    "occurrences": 1,
+    "texts": [
+      "Financial services"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry/manufacturing",
+    "occurrences": 1,
+    "texts": [
+      "Manufacturing"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry/government",
+    "occurrences": 1,
+    "texts": [
+      "Government"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/industry",
+    "occurrences": 1,
+    "texts": [
+      "View all industries"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions",
+    "occurrences": 1,
+    "texts": [
+      "View all solutions"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=ai",
+    "occurrences": 1,
+    "texts": [
+      "AI"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=software-development",
+    "occurrences": 1,
+    "texts": [
+      "Software Development"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=devops",
+    "occurrences": 1,
+    "texts": [
+      "DevOps"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/articles?topic=security",
+    "occurrences": 1,
+    "texts": [
+      "Security"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/articles",
+    "occurrences": 1,
+    "texts": [
+      "View all topics"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/customer-stories",
+    "occurrences": 1,
+    "texts": [
+      "Customer stories"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/events",
+    "occurrences": 1,
+    "texts": [
+      "Events & webinars"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources/whitepapers",
+    "occurrences": 1,
+    "texts": [
+      "Ebooks & reports"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/solutions/executive-insights",
+    "occurrences": 1,
+    "texts": [
+      "Business insights"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://skills.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Skills"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://support.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "Customer support"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/orgs/community/discussions",
+    "occurrences": 1,
+    "texts": [
+      "Community forum"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/trust-center",
+    "occurrences": 1,
+    "texts": [
+      "Trust center"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/partners",
+    "occurrences": 1,
+    "texts": [
+      "Partners"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/resources",
+    "occurrences": 1,
+    "texts": [
+      "View all resources"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/sponsors",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Sponsors Fund open source developers"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://securitylab.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "Security Lab"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://maintainers.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "Maintainer Community"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/accelerator",
+    "occurrences": 1,
+    "texts": [
+      "Accelerator"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://stars.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "GitHub Stars"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://archiveprogram.github.com/",
+    "occurrences": 1,
+    "texts": [
+      "Archive Program"
+    ],
+    "titles": [],
+    "rels": [
+      "noreferrer"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/topics",
+    "occurrences": 1,
+    "texts": [
+      "Topics"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/trending",
+    "occurrences": 1,
+    "texts": [
+      "Trending"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/collections",
+    "occurrences": 1,
+    "texts": [
+      "Collections"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/features/copilot/copilot-business",
+    "occurrences": 1,
+    "texts": [
+      "Copilot for Business Enterprise-grade AI features"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/premium-support",
+    "occurrences": 1,
+    "texts": [
+      "Premium Support Enterprise-grade 24/7 support"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/pricing",
+    "occurrences": 1,
+    "texts": [
+      "Pricing"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.github.com/search-github/github-code-search/understanding-github-code-search-syntax",
+    "occurrences": 2,
+    "texts": [
+      "Search syntax tips",
+      "documentation"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=mem0ai%2Fmem0",
+    "occurrences": 1,
+    "texts": [
+      "Sign up"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai",
+    "occurrences": 1,
+    "texts": [
+      "mem0ai"
+    ],
+    "titles": [],
+    "rels": [
+      "author"
+    ],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0",
+    "occurrences": 9,
+    "texts": [
+      "mem0",
+      "Code",
+      "README",
+      "Contributing",
+      "Apache-2.0 license"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/login?return_to=%2Fmem0ai%2Fmem0",
+    "occurrences": 3,
+    "texts": [
+      "Notifications",
+      "Fork 6k",
+      "Star 53.4k"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/issues",
+    "occurrences": 2,
+    "texts": [
+      "Issues 86",
+      "Issues"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/pulls",
+    "occurrences": 2,
+    "texts": [
+      "Pull requests 142",
+      "Pull requests"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/discussions",
+    "occurrences": 2,
+    "texts": [
+      "Discussions"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/actions",
+    "occurrences": 2,
+    "texts": [
+      "Actions"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/projects",
+    "occurrences": 2,
+    "texts": [
+      "Projects"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/security",
+    "occurrences": 2,
+    "texts": [
+      "Security and quality 0",
+      "Security and quality"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/pulse",
+    "occurrences": 2,
+    "texts": [
+      "Insights"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/branches",
+    "occurrences": 2,
+    "texts": [
+      "Branches"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tags",
+    "occurrences": 2,
+    "texts": [
+      "Tags"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/commits/main/",
+    "occurrences": 2,
+    "texts": [
+      "2,135 Commits"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/.agents/plugins",
+    "occurrences": 2,
+    "texts": [
+      ".agents/ plugins"
+    ],
+    "titles": [
+      "This path skips through empty directories"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/.claude-plugin",
+    "occurrences": 2,
+    "texts": [
+      ".claude-plugin"
+    ],
+    "titles": [
+      ".claude-plugin"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/.cursor-plugin",
+    "occurrences": 2,
+    "texts": [
+      ".cursor-plugin"
+    ],
+    "titles": [
+      ".cursor-plugin"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/.github",
+    "occurrences": 2,
+    "texts": [
+      ".github"
+    ],
+    "titles": [
+      ".github"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/cli",
+    "occurrences": 2,
+    "texts": [
+      "cli"
+    ],
+    "titles": [
+      "cli"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/cookbooks",
+    "occurrences": 2,
+    "texts": [
+      "cookbooks"
+    ],
+    "titles": [
+      "cookbooks"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/docs",
+    "occurrences": 2,
+    "texts": [
+      "docs"
+    ],
+    "titles": [
+      "docs"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/embedchain",
+    "occurrences": 2,
+    "texts": [
+      "embedchain"
+    ],
+    "titles": [
+      "embedchain"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/evaluation",
+    "occurrences": 2,
+    "texts": [
+      "evaluation"
+    ],
+    "titles": [
+      "evaluation"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/examples",
+    "occurrences": 2,
+    "texts": [
+      "examples"
+    ],
+    "titles": [
+      "examples"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/mem0-plugin",
+    "occurrences": 2,
+    "texts": [
+      "mem0-plugin"
+    ],
+    "titles": [
+      "mem0-plugin"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/mem0-ts",
+    "occurrences": 2,
+    "texts": [
+      "mem0-ts"
+    ],
+    "titles": [
+      "mem0-ts"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/mem0",
+    "occurrences": 2,
+    "texts": [
+      "mem0"
+    ],
+    "titles": [
+      "mem0"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/openclaw",
+    "occurrences": 2,
+    "texts": [
+      "openclaw"
+    ],
+    "titles": [
+      "openclaw"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/openmemory",
+    "occurrences": 2,
+    "texts": [
+      "openmemory"
+    ],
+    "titles": [
+      "openmemory"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/scripts",
+    "occurrences": 2,
+    "texts": [
+      "scripts"
+    ],
+    "titles": [
+      "scripts"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/server",
+    "occurrences": 2,
+    "texts": [
+      "server"
+    ],
+    "titles": [
+      "server"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/skills",
+    "occurrences": 2,
+    "texts": [
+      "skills"
+    ],
+    "titles": [
+      "skills"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/tests",
+    "occurrences": 2,
+    "texts": [
+      "tests"
+    ],
+    "titles": [
+      "tests"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/tree/main/vercel-ai-sdk",
+    "occurrences": 2,
+    "texts": [
+      "vercel-ai-sdk"
+    ],
+    "titles": [
+      "vercel-ai-sdk"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/.gitignore",
+    "occurrences": 2,
+    "texts": [
+      ".gitignore"
+    ],
+    "titles": [
+      ".gitignore"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/.pre-commit-config.yaml",
+    "occurrences": 2,
+    "texts": [
+      ".pre-commit-config.yaml"
+    ],
+    "titles": [
+      ".pre-commit-config.yaml"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/AGENTS.md",
+    "occurrences": 2,
+    "texts": [
+      "AGENTS.md"
+    ],
+    "titles": [
+      "AGENTS.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/CLAUDE.md",
+    "occurrences": 2,
+    "texts": [
+      "CLAUDE.md"
+    ],
+    "titles": [
+      "CLAUDE.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/CONTRIBUTING.md",
+    "occurrences": 2,
+    "texts": [
+      "CONTRIBUTING.md"
+    ],
+    "titles": [
+      "CONTRIBUTING.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/LICENSE",
+    "occurrences": 3,
+    "texts": [
+      "LICENSE"
+    ],
+    "titles": [
+      "LICENSE"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/LLM.md",
+    "occurrences": 2,
+    "texts": [
+      "LLM.md"
+    ],
+    "titles": [
+      "LLM.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/MIGRATION_GUIDE_v1.0.md",
+    "occurrences": 2,
+    "texts": [
+      "MIGRATION_GUIDE_v1.0.md"
+    ],
+    "titles": [
+      "MIGRATION_GUIDE_v1.0.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/Makefile",
+    "occurrences": 2,
+    "texts": [
+      "Makefile"
+    ],
+    "titles": [
+      "Makefile"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/README.md",
+    "occurrences": 2,
+    "texts": [
+      "README.md"
+    ],
+    "titles": [
+      "README.md"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/poetry.lock",
+    "occurrences": 2,
+    "texts": [
+      "poetry.lock"
+    ],
+    "titles": [
+      "poetry.lock"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/blob/main/pyproject.toml",
+    "occurrences": 2,
+    "texts": [
+      "pyproject.toml"
+    ],
+    "titles": [
+      "pyproject.toml"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://trendshift.io/repositories/11194",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://mem0.ai/",
+    "occurrences": 3,
+    "texts": [
+      "Learn more",
+      "Mem0",
+      "mem0.ai"
+    ],
+    "titles": [
+      "https://mem0.ai"
+    ],
+    "rels": [
+      "nofollow",
+      "noopener noreferrer nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://mem0.dev/DiG",
+    "occurrences": 3,
+    "texts": [
+      "Join Discord",
+      "Discord"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://mem0.dev/demo",
+    "occurrences": 2,
+    "texts": [
+      "Demo",
+      "Live Demo"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://pepy.tech/project/mem0ai",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://pypi.org/project/mem0ai",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://www.npmjs.com/package/mem0ai",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://www.ycombinator.com/companies/mem0",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://mem0.ai/research",
+    "occurrences": 2,
+    "texts": [
+      "📄 Building Production-Ready AI Agents with Scalable Long-Term Memory →",
+      "Read the full paper"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#new-memory-algorithm-april-2026",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.mem0.ai/migration/oss-v2-to-v3",
+    "occurrences": 1,
+    "texts": [
+      "migration guide"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/memory-benchmarks",
+    "occurrences": 1,
+    "texts": [
+      "evaluation framework"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#research-highlights",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#introduction",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#key-features--use-cases",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#-quickstart-guide-",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#hosted-platform",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://app.mem0.ai/",
+    "occurrences": 1,
+    "texts": [
+      "Mem0 Platform"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#self-hosted-open-source",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#cli",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.mem0.ai/platform/cli",
+    "occurrences": 1,
+    "texts": [
+      "CLI documentation"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#basic-usage",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.mem0.ai/components/llms/overview",
+    "occurrences": 1,
+    "texts": [
+      "Supported LLMs documentation"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://huggingface.co/Alibaba-NLP/gte-Qwen2-1.5B-instruct",
+    "occurrences": 1,
+    "texts": [
+      "Qwen 600M"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.mem0.ai/components/embedders/overview",
+    "occurrences": 1,
+    "texts": [
+      "Supported Embeddings"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.mem0.ai/quickstart",
+    "occurrences": 1,
+    "texts": [
+      "Quickstart"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.mem0.ai/api-reference",
+    "occurrences": 1,
+    "texts": [
+      "API Reference"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#-integrations--demos",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://chromewebstore.google.com/detail/onihkkbipkfeijkadecaafbgagkhglop?utm_source=item-share-cb",
+    "occurrences": 1,
+    "texts": [
+      "Chrome Extension"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.mem0.ai/integrations/langgraph",
+    "occurrences": 1,
+    "texts": [
+      "Guide"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.mem0.ai/integrations/crewai",
+    "occurrences": 1,
+    "texts": [
+      "Example"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#-documentation--support",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.mem0.ai/",
+    "occurrences": 1,
+    "texts": [
+      "https://docs.mem0.ai"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "https://x.com/mem0ai",
+    "occurrences": 1,
+    "texts": [
+      "X (formerly Twitter)"
+    ],
+    "titles": [],
+    "rels": [
+      "nofollow"
+    ],
+    "is_same_host": false
+  },
+  {
+    "url": "mailto:founders@mem0.ai",
+    "occurrences": 1,
+    "texts": [
+      "founders@mem0.ai"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#citation",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#️-license",
+    "occurrences": 1,
+    "texts": [],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/python",
+    "occurrences": 1,
+    "texts": [
+      "python"
+    ],
+    "titles": [
+      "Topic: python"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/application",
+    "occurrences": 1,
+    "texts": [
+      "application"
+    ],
+    "titles": [
+      "Topic: application"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/state-management",
+    "occurrences": 1,
+    "texts": [
+      "state-management"
+    ],
+    "titles": [
+      "Topic: state-management"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/ai",
+    "occurrences": 1,
+    "texts": [
+      "ai"
+    ],
+    "titles": [
+      "Topic: ai"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/memory",
+    "occurrences": 1,
+    "texts": [
+      "memory"
+    ],
+    "titles": [
+      "Topic: memory"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/chatbots",
+    "occurrences": 1,
+    "texts": [
+      "chatbots"
+    ],
+    "titles": [
+      "Topic: chatbots"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/memory-management",
+    "occurrences": 1,
+    "texts": [
+      "memory-management"
+    ],
+    "titles": [
+      "Topic: memory-management"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/agents",
+    "occurrences": 1,
+    "texts": [
+      "agents"
+    ],
+    "titles": [
+      "Topic: agents"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/ai-agents",
+    "occurrences": 1,
+    "texts": [
+      "ai-agents"
+    ],
+    "titles": [
+      "Topic: ai-agents"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/long-term-memory",
+    "occurrences": 1,
+    "texts": [
+      "long-term-memory"
+    ],
+    "titles": [
+      "Topic: long-term-memory"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/rag",
+    "occurrences": 1,
+    "texts": [
+      "rag"
+    ],
+    "titles": [
+      "Topic: rag"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/llm",
+    "occurrences": 1,
+    "texts": [
+      "llm"
+    ],
+    "titles": [
+      "Topic: llm"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/chatgpt",
+    "occurrences": 1,
+    "texts": [
+      "chatgpt"
+    ],
+    "titles": [
+      "Topic: chatgpt"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/topics/genai",
+    "occurrences": 1,
+    "texts": [
+      "genai"
+    ],
+    "titles": [
+      "Topic: genai"
+    ],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#readme-ov-file",
+    "occurrences": 1,
+    "texts": [
+      "Readme"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#Apache-2.0-1-ov-file",
+    "occurrences": 1,
+    "texts": [
+      "Apache-2.0 license"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0#contributing-ov-file",
+    "occurrences": 1,
+    "texts": [
+      "Contributing"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/activity",
+    "occurrences": 1,
+    "texts": [
+      "Activity"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/custom-properties",
+    "occurrences": 1,
+    "texts": [
+      "Custom properties"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/stargazers",
+    "occurrences": 1,
+    "texts": [
+      "53.4k stars"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/watchers",
+    "occurrences": 1,
+    "texts": [
+      "225 watching"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/forks",
+    "occurrences": 1,
+    "texts": [
+      "6k forks"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fmem0ai%2Fmem0&report=mem0ai+%28user%29",
+    "occurrences": 1,
+    "texts": [
+      "Report repository"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/releases",
+    "occurrences": 2,
+    "texts": [
+      "Releases 304",
+      "+ 303 releases"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/releases/tag/ts-v3.0.0",
+    "occurrences": 1,
+    "texts": [
+      "Mem0 Node SDK (v3.0.0) Latest Apr 16, 2026"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/orgs/mem0ai/packages?repo_name=mem0",
+    "occurrences": 1,
+    "texts": [
+      "Packages 0"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/graphs/contributors",
+    "occurrences": 1,
+    "texts": [
+      "Contributors"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=python",
+    "occurrences": 1,
+    "texts": [
+      "Python 58.7%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=typescript",
+    "occurrences": 1,
+    "texts": [
+      "TypeScript 31.0%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=mdx",
+    "occurrences": 1,
+    "texts": [
+      "MDX 4.9%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=jupyter-notebook",
+    "occurrences": 1,
+    "texts": [
+      "Jupyter Notebook 3.0%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=javascript",
+    "occurrences": 1,
+    "texts": [
+      "JavaScript 1.1%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://github.com/mem0ai/mem0/search?l=shell",
+    "occurrences": 1,
+    "texts": [
+      "Shell 0.7%"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://docs.github.com/site-policy/github-terms/github-terms-of-service",
+    "occurrences": 1,
+    "texts": [
+      "Terms"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://docs.github.com/site-policy/privacy-policies/github-privacy-statement",
+    "occurrences": 1,
+    "texts": [
+      "Privacy"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.com/security",
+    "occurrences": 1,
+    "texts": [
+      "Security"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": true
+  },
+  {
+    "url": "https://www.githubstatus.com/",
+    "occurrences": 1,
+    "texts": [
+      "Status"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://github.community/",
+    "occurrences": 1,
+    "texts": [
+      "Community"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  },
+  {
+    "url": "https://support.github.com/?tags=dotcom-footer",
+    "occurrences": 1,
+    "texts": [
+      "Contact"
+    ],
+    "titles": [],
+    "rels": [],
+    "is_same_host": false
+  }
+]
