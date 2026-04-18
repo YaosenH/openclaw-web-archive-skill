@@ -1,0 +1,4 @@
+# .gitignore file
+*.pyc
+__pycache__
+*.DS_Store
